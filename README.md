@@ -1,5 +1,7 @@
 # A Counterexample to Thomassen's Conjecture on Subgraphs of Large Girth
 
+[Article summary and original problem](https://littleproposition.github.io/03-partial-results/thomassen-counterexample/) · [Direct PDF](https://littleproposition.github.io/03-partial-results/thomassen-counterexample/Thomassen-counterexample.pdf) · [Project notes](https://github.com/LittleProposition/03-partial-results/blob/main/thomassen-counterexample/README.md)
+
 **Working draft** · [Read the PDF](Thomassen-counterexample.pdf) · [LaTeX source](Thomassen-counterexample.tex)
 
 ## Overview
