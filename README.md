@@ -25,9 +25,9 @@ The construction uses left and right multiplication in the finite group $\mathrm
 - O. Janzer and B. Sudakov, *Resolution of the Erdős–Sauer problem on regular subgraphs*, Forum of Mathematics, Pi 11 (2023), e19.
 - Open Problem Garden: [Subgraph of large average degree and large girth (OPG-46708)](https://www.unsolvedmath.com/problems/OPG-46708).
 
-## Keywords
+## Keywords and related searches
 
-Thomassen's conjecture; Carsten Thomassen; girth in graphs; large girth subgraphs; high-girth subgraphs; subgraphs of large average degree and large girth; dense graphs; average degree; minimum degree; maximum degree; counterexample; disproof; refutation; OPG-46708; extremal graph theory; extremal combinatorics; bipartite graphs; Erdős–Sauer problem; regular subgraphs; Kühn–Osthus theorem; Janzer–Sudakov; short cycles; finite groups; SL2(Fp); double cosets; cyclic subgroups; spectral expansion; expander graphs; Bourgain–Gamburd method; free products; probabilistic combinatorics.
+Carsten Thomassen's conjecture (Thomassen conjecture); *Girth in graphs* (JCTB 1983); Open Problem Garden OPG-46708, *Subgraph of large average degree and large girth*; graphs of large average degree; arbitrarily large average degree; large minimum degree; high-girth subgraphs; subgraphs of large girth; high-girth subgraphs of high average degree; large average degree and large girth conjecture; bipartite graphs; average degree obstruction; bounded average degree of high-girth subgraphs; candidate counterexample; proposed disproof; d=61; absolute girth g_0; uniform average degree bound 60; short cycles; Kühn–Osthus theorem (Kuhn-Osthus); C4-free subgraphs of large average degree; Erdős–Sauer problem (Erdos-Sauer); Janzer–Sudakov regular subgraphs; SL2(Fp); finite groups; left and right multiplication; double cosets; cyclic subgroups; commuting actions; spectral expansion; expander graphs; Bourgain–Gamburd; free products; probabilistic sampling; structural graph theory; extremal combinatorics. This is a proposed construction awaiting independent verification.
 
 ## AI assistance
 
